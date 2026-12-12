@@ -72,7 +72,7 @@ Opik is an open-source LLM evaluation, testing, and tracing platform developed b
 
 Everything profiled for Opik is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/opik/](https://apis.io/providers/opik/)** — or go straight to one of the APIs or properties below.
 
-### APIs (39)
+### APIs (77)
 
 - [Opik Agent Configs API](https://apis.io/apis/opik/opik-agent-configs-api/) — Agent configuration management
 - [Opik AI Spend API](https://apis.io/apis/opik/opik-ai-spend-api/) — Coding-agent spend analytics
@@ -113,18 +113,85 @@ Everything profiled for Opik is published on APIs.io rather than in this reposit
 - [Opik Welcome Wizard API](https://apis.io/apis/opik/opik-welcome-wizard-api/) — Welcome wizard tracking resources
 - [Opik Workspace permissions API](https://apis.io/apis/opik/opik-workspace-permissions-api/) — Workspace permissions related resources
 - [Opik Workspaces API](https://apis.io/apis/opik/opik-workspaces-api/) — Workspace related resources
+- [Opik Agent Configs API](https://apis.io/apis/opik/opik-agentconfigs-api/) — Agent configuration management
+- [Opik Agent Insights API](https://apis.io/apis/opik/opik-agentinsights-api/) — Agent Insights report results
+- [Opik Agent Insights Enrollment API](https://apis.io/apis/opik/opik-agentinsightsenrollment-api/) — Internal auto-first-run rollout enrollment
+- [Opik Agent Insights Jobs API](https://apis.io/apis/opik/opik-agentinsightsjobs-api/) — Per-(workspace, project) Agent Insights report configuration
+- [Opik Analytics Queries API](https://apis.io/apis/opik/opik-analyticsqueries-api/) — Free-form analytics SQL for Custom Charts
+- [Opik Annotation Queues API](https://apis.io/apis/opik/opik-annotationqueues-api/) — Private annotation queue operations
+- [Opik Assertion Results API](https://apis.io/apis/opik/opik-assertionresults-api/) — Assertion result related resources
+- [Opik Automation Rule Evaluators API](https://apis.io/apis/opik/opik-automationruleevaluators-api/) — Automation rule evaluators resource
+- [Opik Chat Completions API](https://apis.io/apis/opik/opik-chatcompletions-api/) — Chat Completions related resources
+- [Opik Dashboard Saved Queries API](https://apis.io/apis/opik/opik-dashboardsavedqueries-api/) — Internal endpoints for the queries Ollie chart widgets run
+- [Opik Feedback Definitions API](https://apis.io/apis/opik/opik-feedbackdefinitions-api/) — Feedback definitions related resources
+- [Opik Guardrail Models API](https://apis.io/apis/opik/opik-guardrailmodels-api/) — Guardrail models a workspace trains on its own labelled data
+- [Opik Guardrail Policies API](https://apis.io/apis/opik/opik-guardrailpolicies-api/) — Workspace guardrail policy resources
+- [Opik Insights Views API](https://apis.io/apis/opik/opik-insightsviews-api/) — Insights View resources
+- [Opik Llm Models API](https://apis.io/apis/opik/opik-llmmodels-api/) — LLM model registry resources
+- [Opik Manual Evaluation API](https://apis.io/apis/opik/opik-manualevaluation-api/) — Manual evaluation resources for traces, threads, and spans
+- [Opik MCP O Auth API](https://apis.io/apis/opik/opik-mcpoauth-api/) — MCP OAuth 2.1 Authorization Server resources
+- [Opik Model Prices API](https://apis.io/apis/opik/opik-modelprices-api/) — Custom model prices of the workspace's organization
+- [Opik Ollie State API](https://apis.io/apis/opik/opik-olliestate-api/) — Ollie pod state persistence
+- [Opik Open Telemetry Ingestion API](https://apis.io/apis/opik/opik-opentelemetryingestion-api/) — Resource to ingest Traces and Spans via OpenTelemetry
+- [Opik Report Failures API](https://apis.io/apis/opik/opik-reportfailures-api/) — Generic failure log for reports/jobs
+- [Opik Service Toggles API](https://apis.io/apis/opik/opik-servicetoggles-api/) — Service Toggles resources
+- [Opik System Analytics Queries API](https://apis.io/apis/opik/opik-systemanalyticsqueries-api/) — Internal endpoints to run free-form analytics SQL
+- [Opik System Usage API](https://apis.io/apis/opik/opik-systemusage-api/) — System usage related resource
+- [Opik Topics API](https://apis.io/apis/opik/opik-topics-api/) — Internal topics operations
+- [Opik Views API](https://apis.io/apis/opik/opik-views-api/) — Generated view resources
+- [Opik Welcome Wizard API](https://apis.io/apis/opik/opik-welcomewizard-api/) — Welcome wizard tracking resources
+- [Opik Workspace Permissions API](https://apis.io/apis/opik/opik-workspacepermissions-api/) — Workspace permissions related resources
+- [Opik Agent Insights API](https://apis.io/apis/opik/opik-agent-insights-api/) — Agent Insights report results
+- [Opik Agent Insights enrollment API](https://apis.io/apis/opik/opik-agent-insights-enrollment-api/) — Internal auto-first-run rollout enrollment
+- [Opik Agent Insights Jobs API](https://apis.io/apis/opik/opik-agent-insights-jobs-api/) — Per-(workspace, project) Agent Insights report configuration
+- [Opik Analytics queries API](https://apis.io/apis/opik/opik-analytics-queries-api/) — Free-form analytics SQL for Custom Charts
+- [Opik Dashboard saved queries API](https://apis.io/apis/opik/opik-dashboard-saved-queries-api/) — Internal endpoints for the queries Ollie chart widgets run
+- [Opik Guardrail models API](https://apis.io/apis/opik/opik-guardrail-models-api/) — Guardrail models a workspace trains on its own labelled data
+- [Opik Guardrail policies API](https://apis.io/apis/opik/opik-guardrail-policies-api/) — Workspace guardrail policy resources
+- [Opik Model Prices API](https://apis.io/apis/opik/opik-model-prices-api/) — Custom model prices of the workspace's organization
+- [Opik Report Failures API](https://apis.io/apis/opik/opik-report-failures-api/) — Generic failure log for reports/jobs
+- [Opik System analytics queries API](https://apis.io/apis/opik/opik-system-analytics-queries-api/) — Internal endpoints to run free-form analytics SQL
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (3)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Opik Agentic Access](https://apis.io/agentic-access/opik/opik-agentic-access/)
+
+#### JSON Schema (187)
 
 The data models the API reads and writes.
 
-- [Experiment](https://apis.io/schemas/opik/opik-experiment/)
-- [Span](https://apis.io/schemas/opik/opik-span/)
-- [Trace](https://apis.io/schemas/opik/opik-trace/)
+- [ActivateRequest](https://apis.io/schemas/opik/opik-activate-request/)
+- [AgentBlueprint_Public](https://apis.io/schemas/opik/opik-agent-blueprint-public/)
+- [AgentConfigCreate_Write](https://apis.io/schemas/opik/opik-agent-config-create-write/)
+- [AgentConfigEnvSetByName](https://apis.io/schemas/opik/opik-agent-config-env-set-by-name/)
+- [AgentConfigEnvUpdate](https://apis.io/schemas/opik/opik-agent-config-env-update/)
+- [AgentConfigRemoveValues](https://apis.io/schemas/opik/opik-agent-config-remove-values/)
+- [AgentInsightsGuidanceUpdate](https://apis.io/schemas/opik/opik-agent-insights-guidance-update/)
+- [AgentInsightsIssuePage](https://apis.io/schemas/opik/opik-agent-insights-issue-page/)
+- [AgentInsightsIssueUpdate](https://apis.io/schemas/opik/opik-agent-insights-issue-update/)
+- [AgentInsightsIssueWithDetails](https://apis.io/schemas/opik/opik-agent-insights-issue-with-details/)
+- [AgentInsightsJob](https://apis.io/schemas/opik/opik-agent-insights-job/)
+- [AgentInsightsJobUpdate](https://apis.io/schemas/opik/opik-agent-insights-job-update/)
+- [Agent Insights Jobs_triggerAgentInsightsJob_Response_202](https://apis.io/schemas/opik/opik-agent-insights-jobs-trigger-agent-insights-job-response-202/)
+- [AgentInsightsReport](https://apis.io/schemas/opik/opik-agent-insights-report/)
+- [AlertPage_Public](https://apis.io/schemas/opik/opik-alert-page-public/)
+- [Alert_Public](https://apis.io/schemas/opik/opik-alert-public/)
+- [Alert_Write](https://apis.io/schemas/opik/opik-alert-write/)
+- [AnalyticsQueryRequest](https://apis.io/schemas/opik/opik-analytics-query-request/)
+- [AnalyticsQueryResponse](https://apis.io/schemas/opik/opik-analytics-query-response/)
+- [AnnotationQueueBatch_Write](https://apis.io/schemas/opik/opik-annotation-queue-batch-write/)
+- [AnnotationQueuePage_Public](https://apis.io/schemas/opik/opik-annotation-queue-page-public/)
+- [AnnotationQueue_Public](https://apis.io/schemas/opik/opik-annotation-queue-public/)
+- [AnnotationQueueUpdate](https://apis.io/schemas/opik/opik-annotation-queue-update/)
+- [AnnotationQueue_Write](https://apis.io/schemas/opik/opik-annotation-queue-write/)
+- [AssertionResultBatch](https://apis.io/schemas/opik/opik-assertion-result-batch/)
+- …and 162 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -177,16 +244,46 @@ Postman and Open Collection request collections.
 - [Opik REST Optimizations API](https://apis.io/collections/opik/open-opik-optimizations-api/)
 - …and 14 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (23)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Opik Alerts Api Certification Overlay](https://apis.io/overlays/opik/opik-alerts-api-certification-overlay/)
+- [Opik Annotation Queues Api Certification Overlay](https://apis.io/overlays/opik/opik-annotation-queues-api-certification-overlay/)
+- [Opik Automation Rule Evaluators Api Certification Overlay](https://apis.io/overlays/opik/opik-automation-rule-evaluators-api-certification-overlay/)
+- [Opik Check Api Certification Overlay](https://apis.io/overlays/opik/opik-check-api-certification-overlay/)
+- [Opik Dashboards Api Certification Overlay](https://apis.io/overlays/opik/opik-dashboards-api-certification-overlay/)
+- [Opik Datasets Api Certification Overlay](https://apis.io/overlays/opik/opik-datasets-api-certification-overlay/)
+- [Opik Environments Api Certification Overlay](https://apis.io/overlays/opik/opik-environments-api-certification-overlay/)
+- [Opik Experiments Api Certification Overlay](https://apis.io/overlays/opik/opik-experiments-api-certification-overlay/)
+- [Opik Feedback Definitions Api Certification Overlay](https://apis.io/overlays/opik/opik-feedback-definitions-api-certification-overlay/)
+- [Opik Insights Views Api Certification Overlay](https://apis.io/overlays/opik/opik-insights-views-api-certification-overlay/)
+- [Opik Llm Models Api Certification Overlay](https://apis.io/overlays/opik/opik-llm-models-api-certification-overlay/)
+- [Opik Llmproviderkey Api Certification Overlay](https://apis.io/overlays/opik/opik-llmproviderkey-api-certification-overlay/)
+- [Opik Optimizations Api Certification Overlay](https://apis.io/overlays/opik/opik-optimizations-api-certification-overlay/)
+- [Opik Projects Api Certification Overlay](https://apis.io/overlays/opik/opik-projects-api-certification-overlay/)
+- [Opik Prompts Api Certification Overlay](https://apis.io/overlays/opik/opik-prompts-api-certification-overlay/)
+- [Opik Retention Rules Api Certification Overlay](https://apis.io/overlays/opik/opik-retention-rules-api-certification-overlay/)
+- [Opik Service Toggles Api Certification Overlay](https://apis.io/overlays/opik/opik-service-toggles-api-certification-overlay/)
+- [Opik Spans Api Certification Overlay](https://apis.io/overlays/opik/opik-spans-api-certification-overlay/)
+- [Opik System Usage Api Certification Overlay](https://apis.io/overlays/opik/opik-system-usage-api-certification-overlay/)
+- [Opik Traces Api Certification Overlay](https://apis.io/overlays/opik/opik-traces-api-certification-overlay/)
+- [Opik Welcome Wizard Api Certification Overlay](https://apis.io/overlays/opik/opik-welcome-wizard-api-certification-overlay/)
+- [Opik Workspace Permissions Api Certification Overlay](https://apis.io/overlays/opik/opik-workspace-permissions-api-certification-overlay/)
+- [Opik Workspaces Api Certification Overlay](https://apis.io/overlays/opik/opik-workspaces-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Opik — jsonschema rules](https://apis.io/rules/opik/opik-jsonschema-spectral-rules/)
+- [Opik API Rules](https://apis.io/rules/opik/opik-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Opik Authentication](https://apis.io/security/opik/opik-authentication/)
 - [Opik Domain Security](https://apis.io/security/opik/opik-domain-security/)
 - [Opik Trust Center](https://apis.io/security/opik/opik-trust-center/)
 
@@ -215,25 +312,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.comet.com/site/products/opik/)
 - [Documentation](https://www.comet.com/docs/opik/)
+- [Getting started](https://www.comet.com/docs/opik/quickstart)
+- [API reference](https://www.comet.com/docs/opik/llms.txt)
 - [Pricing](https://www.comet.com/site/pricing/)
 - [Changelog](https://www.comet.com/docs/opik/changelog)
 - [Blog](https://www.comet.com/site/blog/)
+- [Compliance](https://trust.comet.com/)
+- [Terms of service](https://www.comet.com/site/terms-of-service/)
+- [Privacy policy](https://www.comet.com/site/privacy-policy/)
 - [Status](https://status.comet.com/)
 
 ## API Evangelist rating
 
-**Kin Score 47.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.3 |
+| Discoverability | 73.2 |
+| Contract quality | 55.8 |
 | Contract governance | 23.5 |
-| Operational transparency | 68.4 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 17.9 |
-| Access clarity | 50.0 |
+| Access clarity | 46.8 |
 
-**Agent readiness 27.8** — agent-aware
+**Agent readiness 45.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -241,7 +343,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
@@ -252,14 +354,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/opik/](https://apis.io/providers/opik/).
 
